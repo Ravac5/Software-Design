@@ -10,4 +10,6 @@ En el main se crean diez hilos que envian tres documentos cada uno, totalizando 
 
 ## Imagen
 
-![imagen de consola](../../imagenes/imagenejercicio2.9.png)
+![imagen de consola](../../imagenes/imagen1ejercicio2.9.png)
+![imagen de consola](../../imagenes/imagen2ejercicio2.9.png)
+![imagen de consola](../../imagenes/imagen3ejercicio2.9.png)
