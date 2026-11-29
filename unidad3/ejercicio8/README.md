@@ -6,7 +6,7 @@ En este ejercicio se aplica el patron Factory Method para refactorizar un diseñ
 
 La clase abstracta `factoradeCompresion` declara el metodo factory `crearCompresor()` y un metodo `procesarCompresion(String archivo)` que combina la creacion del objeto con su uso, de modo que el codigo cliente invoca `procesarCompresion()` sin necesidad conocer los detalles de creacion. Cada subclase de factory (`zipFactory`, `tarFactory`, `gzFactory`) sobrescribe `crearCompresor()` para instanciar su respectivo compresor, lo que cumple estrictamente con el principio de responsabilidad única al separar la lógica de seleccion de la lógica de compresión.
 
-En el main se demuestra el refactoring: el codigo cliente ahora utiliza factorias en lugar de bloques condicionales if-else e if para seleccionar y construir el compresor adecuado, resultando en un codigo más limpio, mantenimiento más fácil y adherencia al principio de responsabilidad única.
+En el main se demuestra el refactoring: el codigo cliente ahora utiliza factorias en lugar de bloques condicionales if-else if para seleccionar y construir el compresor adecuado, resultando en un codigo más limpio, mantenimiento más fácil y adherencia al principio de responsabilidad única.
 
 ## Imagen
 
