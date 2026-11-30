@@ -1,4 +1,4 @@
-public abstract class factoradeCompresion {
+public abstract class factoriaCompresion {
     public abstract compresor crearCompresor();
 
     public void procesarCompresion(String archivo) {

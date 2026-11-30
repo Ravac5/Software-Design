@@ -1,5 +1,5 @@
-public class factorEhttpFactory extends factoredaConectorIoT {
-    public factorEhttpFactory() {
+public class factoriaHttpFactory extends factoriaConectorIoT {
+    public factoriaHttpFactory() {
         super("HTTP Factory");
     }
 

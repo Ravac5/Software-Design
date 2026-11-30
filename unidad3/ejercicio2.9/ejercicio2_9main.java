@@ -5,17 +5,17 @@ class ejercicio2_9main {
         // Cada factory crea un tipo de sensor específico y registra su estado inicial
         // Se pueden agregar nuevas factorías en tiempo de ejecución sin modificar este código
 
-        factorodiaSensor modbusFactory = new factoramodbus();
+        factoriaSensor modbusFactory = new factoramodbus();
         System.out.println();
         modbusFactory.registrarYCrear("address=1;baud=9600");
 
         System.out.println();
-        factorodiaSensor i2cFactory = new factorai2c();
+        factoriaSensor i2cFactory = new factorai2c();
         System.out.println();
         i2cFactory.registrarYCrear("address=0x48;frequency=100kHz");
 
         System.out.println();
-        factorodiaSensor spiFactory = new factoraspis();
+        factoriaSensor spiFactory = new factoraspis();
         System.out.println();
         spiFactory.registrarYCrear("mode=0;clock=1MHz");
         System.out.println();

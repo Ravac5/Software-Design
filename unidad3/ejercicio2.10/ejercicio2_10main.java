@@ -6,7 +6,7 @@ class ejercicio2_10main {
         // La factoría valida los datos y crea el documento apropiado
 
         System.out.println("Option 1: Federal Title Deed");
-        factoradiaTitulo factoryMX = new factoriaTituloFederal();
+        factoriaTitulo factoryMX = new factoriaTituloFederal();
         tituloPropiedad tf1 = factoryMX.crearTitulo();
         if (factoryMX.validarDatosObligatorios("Federal", "ID-12345", "2024-01-15")) {
             System.out.println("Validation passed for Federal.");
@@ -18,7 +18,7 @@ class ejercicio2_10main {
         System.out.println();
 
         System.out.println("Option 2: State Title Deed");
-        factoradiaTitulo factoryAR = new factoriaTituloEstatal();
+        factoriaTitulo factoryAR = new factoriaTituloEstatal();
         tituloPropiedad tf2 = factoryAR.crearTitulo();
         if (factoryAR.validarDatosObligatorios("State", "ID-67890", "2024-01-15")) {
             System.out.println("Validation passed for State.");
@@ -31,7 +31,7 @@ class ejercicio2_10main {
 
         // Test: validación fallida - datos faltantes
         System.out.println("Option 3: Invalid data test (missing jurisdiction)");
-        factoradiaTitulo factoryInvalid = new factoriaTituloFederal();
+        factoriaTitulo factoryInvalid = new factoriaTituloFederal();
         if (!factoryInvalid.validarDatosObligatorios("", "ID-12345", "2024-01-15")) {
             System.out.println("correctly rejected: Empty jurisdiction");
         }

@@ -1,4 +1,4 @@
-public abstract class factoradeImportadora {
+public abstract class factoriaImportadora {
     public abstract importadora crearImportadora();
 
     public void procesarImportacion(String archivo) {

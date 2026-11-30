@@ -1,4 +1,4 @@
-public class factoriaTituloFederal extends factoradiaTitulo {
+public class factoriaTituloFederal extends factoriaTitulo {
     @Override
     public tituloPropiedad crearTitulo() {
         System.out.println("Enterprise Factory Federal: Creating federal title deed...");

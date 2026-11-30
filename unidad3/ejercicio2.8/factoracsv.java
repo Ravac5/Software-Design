@@ -1,4 +1,4 @@
-public class factoracsv extends factoradeImportadora {
+public class factoracsv extends factoriaImportadora {
     @Override
     public importadora crearImportadora() {
         System.out.println("Factory: Seleccionando importador CSV...");

@@ -1,4 +1,4 @@
-class correoTradicional implements servicioEnvio {
+class servicioCorreoTradicional implements servicioEnvio {
     @Override
     public double calcularCosto(double peso, double distancia) {
         double base = 5.0;

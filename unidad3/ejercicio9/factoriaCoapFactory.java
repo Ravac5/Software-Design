@@ -1,5 +1,5 @@
-public class factorEcoapFactory extends factoredaConectorIoT {
-    public factorEcoapFactory() {
+public class factoriaCoapFactory extends factoriaConectorIoT {
+    public factoriaCoapFactory() {
         super("CoAP Factory");
     }
 

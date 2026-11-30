@@ -1,4 +1,4 @@
-public class factorajson extends factoradeImportadora {
+public class factorajson extends factoriaImportadora {
     @Override
     public importadora crearImportadora() {
         System.out.println("Factory: Seleccionando importador JSON...");

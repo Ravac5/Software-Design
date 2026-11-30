@@ -1,5 +1,5 @@
-public class factoremqttFactory extends factoredaConectorIoT {
-    public factoremqttFactory() {
+public class factoriaMqttFactory extends factoriaConectorIoT {
+    public factoriaMqttFactory() {
         super("MQTT Factory");
     }
 

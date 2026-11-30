@@ -1,7 +1,7 @@
-class factoriaCorreoTradicional extends factoradiaEnvio {
+class factoriaCorreoTradicional extends factoriaEnvio {
     @Override
     public servicioEnvio crearServicioEnvio() {
         System.out.println("Factory: Creando servicio de Correo Tradicional...");
-        return new correoTradicional();
+        return new servicioCorreoTradicional();
     }
 }

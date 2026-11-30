@@ -1,4 +1,4 @@
-class envioExpreso implements servicioEnvio {
+class servicioEnvioExpreso implements servicioEnvio {
     @Override
     public double calcularCosto(double peso, double distancia) {
         double base = 15.0;

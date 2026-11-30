@@ -1,4 +1,4 @@
-public class factoraxml extends factoradeImportadora {
+public class factoraxml extends factoriaImportadora {
     @Override
     public importadora crearImportadora() {
         System.out.println("Factory: Seleccionando importador XML...");

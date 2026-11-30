@@ -1,4 +1,4 @@
-class factoraspis extends factorodiaSensor {
+class factoraspis extends factoriaSensor {
     public static final String nombreFactory = "SPI Factory";
 
     @Override

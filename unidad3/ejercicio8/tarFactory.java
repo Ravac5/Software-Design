@@ -1,4 +1,4 @@
-public class tarFactory extends factoradeCompresion {
+public class tarFactory extends factoriaCompresion {
     @Override
     public compresor crearCompresor() {
         System.out.println("Factory: Seleccionando compresor TAR...");

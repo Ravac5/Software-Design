@@ -1,4 +1,4 @@
-abstract class factorodiaSensor {
+abstract class factoriaSensor {
     String nombreFactory = "Sensor Factory";
 
     public abstract sensor crearSensor();

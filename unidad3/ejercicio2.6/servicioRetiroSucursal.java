@@ -1,4 +1,4 @@
-class retiroSucursal implements servicioEnvio {
+class servicioRetiroSucursal implements servicioEnvio {
     @Override
     public double calcularCosto(double peso, double distancia) {
         double base = 2.0;

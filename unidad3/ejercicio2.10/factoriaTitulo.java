@@ -1,4 +1,4 @@
-public abstract class factoradiaTitulo {
+public abstract class factoriaTitulo {
     public abstract tituloPropiedad crearTitulo();
 
     public boolean validarDatosObligatorios(String jurisdiccion, String identificacion, String fecha) {

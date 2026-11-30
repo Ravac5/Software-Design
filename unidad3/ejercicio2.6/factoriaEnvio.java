@@ -1,4 +1,4 @@
-abstract class factoradiaEnvio {
+abstract class factoriaEnvio {
     public abstract servicioEnvio crearServicioEnvio();
 
     public boolean validarDestino(String pais, String codigoPostal) {

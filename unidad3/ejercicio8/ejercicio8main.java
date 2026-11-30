@@ -12,15 +12,15 @@ public class ejercicio8main {
 
         // Después: usando Factory Method
         System.out.println("Opción 1: Compresor ZIP");
-        factoradeCompresion factory1 = new zipFactory();
+        factoriaCompresion factory1 = new zipFactory();
         factory1.procesarCompresion("informes.zip");
 
         System.out.println("Opción 2: Compresor TAR");
-        factoradeCompresion factory2 = new tarFactory();
+        factoriaCompresion factory2 = new tarFactory();
         factory2.procesarCompresion("archivos.tar");
 
         System.out.println("Opción 3: Compresor GZ");
-        factoradeCompresion factory3 = new gzFactory();
+        factoriaCompresion factory3 = new gzFactory();
         factory3.procesarCompresion("backup.gz");
     }
 }

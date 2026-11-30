@@ -1,4 +1,4 @@
-class factorai2c extends factorodiaSensor {
+class factorai2c extends factoriaSensor {
     public static final String nombreFactory = "I2C Factory";
 
     @Override

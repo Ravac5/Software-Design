@@ -1,7 +1,7 @@
-public abstract class factoredaConectorIoT {
+public abstract class factoriaConectorIoT {
     private String nombreFactory;
 
-    public factoredaConectorIoT(String nombreFactory) {
+    public factoriaConectorIoT(String nombreFactory) {
         this.nombreFactory = nombreFactory;
     }
 

@@ -1,4 +1,4 @@
-class factoramodbus extends factorodiaSensor {
+class factoramodbus extends factoriaSensor {
     public static final String nombreFactory = "ModBus Factory";
 
     @Override

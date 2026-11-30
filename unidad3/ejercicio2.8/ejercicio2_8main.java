@@ -12,17 +12,17 @@ public class ejercicio2_8main {
 
         // Después: usando Factory Method
         System.out.println("Opción 1: Importador CSV");
-        factoradeImportadora factory1 = new factoracsv();
+        factoriaImportadora factory1 = new factoracsv();
         factory1.procesarImportacion("datos.csv");
 
         System.out.println();
         System.out.println("Opción 2: Importador XML");
-        factoradeImportadora factory2 = new factoraxml();
+        factoriaImportadora factory2 = new factoraxml();
         factory2.procesarImportacion("datos.xml");
 
         System.out.println();
         System.out.println("Opción 3: Importador JSON");
-        factoradeImportadora factory3 = new factorajson();
+        factoriaImportadora factory3 = new factorajson();
         factory3.procesarImportacion("datos.json");
 
         System.out.println();
