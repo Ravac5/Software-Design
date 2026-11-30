@@ -2,7 +2,7 @@
 
 ## Explicacion
 
-En este ejercicio se utiliza el patron Factory Method para estandarizar la creacion de objetos de notificacion en una plataforma de monitoreo. La interface `canalAlerta` define el contrato common de `enviar(String mensaje)`, y sus implementaciones concretas `consolaAlerta` y `archivoAlerta` comportamientos distintos pero compatibles.
+En este ejercicio se utiliza el patron Factory Method para estandarizar la creacion de objetos de notificacion en una plataforma de monitoreo. La interface `canalAlerta` define el contrato común de `enviar(String mensaje)`, y sus implementaciones concretas `consolaAlerta` y `archivoAlerta` presentan comportamientos distintos pero compatibles.
 
 La clase abstracta `fabricaAlerta` declara el metodo factory `crearAlerta()`, y sus subclasses `fabricaConsola` y `fabricaArchivo` sobrescriben este metodo para producir sus respectivos alertadores. Las clases consumidoras interactuan exclusivamente con la interfaz abstracta `canalAlerta`, y la creacion de objetos queda resuelta a traves de los metodos de factory correspondientes.
 
